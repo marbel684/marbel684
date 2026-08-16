@@ -24,14 +24,12 @@
 identite:
   nom: Marouane Belhaddade
   formation: Diplome d'ingenieur - Mecanique Avancee (2024-2027)
-  ecole: Sigma Clermont
   specialisation: Machines, Robots & Systemes
 domaines:
   - Automatisme et controle-commande
   - Robotique industrielle
   - Systemes embarques
   - Conception mecanique et electronique
-recherche: Alternance 1 an, disponible des septembre 2026
 ```
 
 <br/>
@@ -52,27 +50,6 @@ recherche: Alternance 1 an, disponible des septembre 2026
   <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00F0FF"/>
 </div>
 
-<br/>
-
-## Experience
-
-**Stage Assistant Ingenieur - Conception et Robotique**
-`CiTIUS, Santiago de Compostela` · Mai 2026 - Present
-- Developpement en C++ sous ROS d'un bras robotique d'assistance pour la decoupe et la manutention agroalimentaire
-- Modelisation et dimensionnement de supports structurels sous CATIA V5 / 3DExperience
-- Tests de validation fonctionnelle et de synchronisation logicielle/materielle sur banc de test
-
-<br/>
-
-## Projets
-
-**Robot Humanoide Conversationnel** · Sigma Clermont, 2025-2026
-- Conception des circuits electroniques et integration des composants (microcontroleurs, capteurs, actionneurs)
-- Algorithmes de traitement du signal et d'interaction verbale en C++, synchronisation logicielle/materielle optimisee
-
-**Robot Autonome - 1er / 18 equipes** · Sigma Clermont, 2024-2025
-- Modelisation CAO complete sous 3DExperience, selection des capteurs et actionneurs
-- Programmation Arduino des algorithmes de tri et positionnement d'objets heterogenes
 
 <br/>
 
